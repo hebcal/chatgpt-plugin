@@ -31,7 +31,7 @@
         "shortDescription": "Jewish calendar and holidays",
         "longDescription": "Hebcal answers Jewish calendar questions in ChatGPT.\n\nLook up Shabbat and holiday candle-lighting and Havdalah times for any location, see a day's zmanim (halachic times such as sunrise, the latest time for the morning Shema and nightfall), or list every Jewish holiday in a year, including Rosh Chodesh, minor fasts and modern Israeli holidays. Convert a date between the Hebrew and Gregorian calendars, and work out the coming anniversaries of a yahrzeit. Find the weekly Torah portion for any date, in Israel or the Diaspora, and the Daf Yomi page for any day.\n\nHebcal only reads calendar data. It needs no account and changes nothing.",
         "developerName": "Hebcal",
-        "category": "Lifestyle",
+        "category": "Productivity",
         "capabilities": [
           "Shabbat and holiday candle-lighting and Havdalah times for any location",
           "Zmanim (halachic times) for any location and date",
@@ -61,12 +61,6 @@
               "prompt": "In Jerusalem on Friday, January 8, 2027, when is sunrise, and when are candle lighting and Havdalah that Shabbat?",
               "tools_triggered": "zmanim, shabbat-times",
               "expected_behavior": "Returns that day's zmanim for Jerusalem, including sunrise, and candle lighting on Friday 2027-01-08 at 16:33 and Havdalah on Saturday 2027-01-09 at 17:32, Jerusalem time, with Parashat Vaera as that week's portion."
-            },
-            {
-              "description": "A day's zmanim for a city",
-              "prompt": "What time is the latest Shema (sof zman Kriat Shema) in New York on March 1, 2027?",
-              "tools_triggered": "zmanim",
-              "expected_behavior": "Returns the zmanim for New York on Monday 2027-03-01 (22 Adar I 5787), including sunrise at 06:30, the latest Shema at 09:19 according to the Gra (08:43 according to the Magen Avraham, 72 minutes) and sunset at 17:47, Eastern time."
             },
             {
               "description": "Jewish holidays in a civil year",
