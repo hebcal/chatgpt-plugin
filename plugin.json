@@ -63,6 +63,12 @@
               "expected_behavior": "Returns that day's zmanim for Jerusalem, including sunrise, and candle lighting on Friday 2027-01-08 at 16:33 and Havdalah on Saturday 2027-01-09 at 17:32, Jerusalem time, with Parashat Vaera as that week's portion."
             },
             {
+              "description": "A day's zmanim for a city",
+              "prompt": "What time is the latest Shema (sof zman Kriat Shema) in New York on March 1, 2027?",
+              "tools_triggered": "zmanim",
+              "expected_behavior": "Returns the zmanim for New York on Monday 2027-03-01 (22 Adar I 5787), including sunrise at 06:30, the latest Shema at 09:19 according to the Gra (08:43 according to the Magen Avraham, 72 minutes) and sunset at 17:47, Eastern time."
+            },
+            {
               "description": "Jewish holidays in a civil year",
               "prompt": "When are Rosh Hashanah, Yom Kippur and Passover in 2027?",
               "tools_triggered": "jewish-holidays-year",
